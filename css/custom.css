@@ -1,0 +1,7 @@
+.mw8, .measure-wide, .w-two-thirds-l {
+  max-width: 82rem !important;
+  width: 90% !important;
+}
+.nested-copy-line-height p, .nested-copy-line-height li {
+  font-size: 1.7rem !important;
+}

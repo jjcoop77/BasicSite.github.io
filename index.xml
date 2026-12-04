@@ -10,36 +10,48 @@
 		
 		
 		
-			<lastBuildDate>Sun, 04 Oct 2026 11:24:23 -0400</lastBuildDate>
-		
 			<atom:link href="https://jjcoop77.github.io/BasicSite.github.io/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Mypost</title>
-				<link>https://jjcoop77.github.io/BasicSite.github.io/posts/mypost/</link>
-				<pubDate>Sun, 04 Oct 2026 11:24:23 -0400</pubDate>
-				<guid>https://jjcoop77.github.io/BasicSite.github.io/posts/mypost/</guid>
-				<description>&lt;p&gt;This is some test content&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-java&#34; data-lang=&#34;java&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;public&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;main&lt;/span&gt;(String&lt;span style=&#34;color:#f92672&#34;&gt;[]&lt;/span&gt;args) {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    System.&lt;span style=&#34;color:#a6e22e&#34;&gt;out&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;println&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;This is a print statement&amp;#34;&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
-			</item>
-			<item>
-				<title>Guía de Visitantes</title>
-				<link>https://jjcoop77.github.io/BasicSite.github.io/gu%C3%ADa_de_visitantes/</link>
-				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://jjcoop77.github.io/BasicSite.github.io/gu%C3%ADa_de_visitantes/</guid>
-				<description>&lt;h2 id=&#34;todo-visitors-guide-information&#34;&gt;//TODO: Visitors Guide information&lt;/h2&gt;</description>
-			</item>
 			<item>
 				<title>Historia</title>
 				<link>https://jjcoop77.github.io/BasicSite.github.io/historia/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://jjcoop77.github.io/BasicSite.github.io/historia/</guid>
-				<description>&lt;h2 id=&#34;el-inicio-en-1974&#34;&gt;El inicio en 1974&lt;/h2&gt;&#xA;&lt;p&gt;El 15 de diciembre de 1974, activistas de &lt;strong&gt;Pro-Cicla&lt;/strong&gt; cerraron varias avenidas principales de Bogotá para protestar contra la congestión vehicular y reclamar espacio público.&lt;/p&gt;&#xA;&lt;h2 id=&#34;expansión-institucional&#34;&gt;Expansión institucional&lt;/h2&gt;&#xA;&lt;p&gt;En los años noventa, el &lt;strong&gt;IDRD&lt;/strong&gt; asumió la gestión y amplió la ruta. Hoy supera los &lt;strong&gt;127 kilómetros&lt;/strong&gt; cada domingo y festivo, de 7:00 a.m. a 2:00 p.m.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://jjcoop77.github.io/BasicSite.github.io/images/ciclovia.jpg&#34; alt=&#34;Ciclistas en Bogotá&#34;&gt;&lt;/p&gt;</description>
+				<description>&lt;p&gt;La Ciclovía empezó en 1974. La Ciclovía empezó como una idea de salud y comunidad. En diciembre de 1974, un grupo de residentes y estudiantes cerró cinco kilómetros de calle a los carros porque querían espacio para las personas.&lt;/p&gt;&#xA;&lt;p&gt;Hoy la Ciclovía tiene 141,46 kilómetros. El IDRD organiza el evento. En abril de 2026, el IDRD abrió un &lt;strong&gt;tramo&lt;/strong&gt; nuevo en Suba.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Impacto</title>
 				<link>https://jjcoop77.github.io/BasicSite.github.io/impacto/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
 				<guid>https://jjcoop77.github.io/BasicSite.github.io/impacto/</guid>
-				<description>&lt;p&gt;La Ciclovía transforma semanalmente la movilidad y la vida social de la capital:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Salud pública:&lt;/strong&gt; Más de &lt;strong&gt;1.5 millones&lt;/strong&gt; de personas realizan actividad física gratuita cada domingo.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Medio ambiente:&lt;/strong&gt; Reduce las emisiones de carbono y mejora la calidad del aire al restringir automóviles.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Equidad social:&lt;/strong&gt; Conecta barrios de distintos estratos en un mismo espacio recreativo.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Modelo global:&lt;/strong&gt; Inspiró programas similares (&lt;em&gt;Open Streets&lt;/em&gt;) en cientos de ciudades del mundo.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+				<description>&lt;p&gt;Este evento refleja los valores de la comunidad y la salud. Muestra la idea de que las calles son para todas las personas.&lt;/p&gt;&#xA;&lt;p&gt;Hoy en día, la Ciclovía también ayuda al medio ambiente porque reduce el uso de carros y promueve una cultura más sostenible.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Guía de Visitantes</title>
+				<link>https://jjcoop77.github.io/BasicSite.github.io/guia-de-visitantes/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://jjcoop77.github.io/BasicSite.github.io/guia-de-visitantes/</guid>
+				<description>&lt;h2 id=&#34;información-general&#34;&gt;Información general&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;u&gt;Se cierran&lt;/u&gt; las calles de 7:00 a.m. a 2:00 p.m.&lt;/li&gt;&#xA;&lt;li&gt;&lt;u&gt;Se ven&lt;/u&gt; muchas personas en las calles.&lt;/li&gt;&#xA;&lt;li&gt;La gente come comida callejera y toma bebidas.&lt;/li&gt;&#xA;&lt;li&gt;También hay actividades &lt;strong&gt;gratis&lt;/strong&gt; para los habitantes y los turistas.&lt;/li&gt;&#xA;&lt;li&gt;&lt;u&gt;Se promueve&lt;/u&gt; el ocio y el movimiento en la ciudad.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;img src=&#34;../images/comida.jpg&#34; alt=&#34;Comida callejera&#34; style=&#34;float: right; width: 570px; margin: 0 -550px 15px 20px; border-radius: 8px;&#34;&gt;&#xA;&lt;h2 id=&#34;recomendaciones&#34;&gt;Recomendaciones&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;u&gt;Ven&lt;/u&gt; a la Ciclovía los domingos por la mañana.&lt;/li&gt;&#xA;&lt;li&gt;&lt;u&gt;Sal&lt;/u&gt; de casa antes de las 2:00 p.m.&lt;/li&gt;&#xA;&lt;li&gt;&lt;u&gt;Prueba&lt;/u&gt; la comida callejera y &lt;u&gt;toma&lt;/u&gt; una botella de agua.&lt;/li&gt;&#xA;&lt;li&gt;&lt;u&gt;Pasea&lt;/u&gt; por las calles, &lt;u&gt;charla&lt;/u&gt; con tus amigos y &lt;u&gt;relájate&lt;/u&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;u&gt;No trasnoches&lt;/u&gt; el sábado para disfrutar del día.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Comparación</title>
+				<link>https://jjcoop77.github.io/BasicSite.github.io/comparacion/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://jjcoop77.github.io/BasicSite.github.io/comparacion/</guid>
+				<description>&lt;p&gt;En Bogotá, hay muchos problemas de tráfico, pero la gente usa mucho la bicicleta y el transporte público. En Bogotá, la &lt;strong&gt;densidad&lt;/strong&gt; de población está alta y la gente usa mucho el espacio público. La historia de las calles y las decisiones del &lt;strong&gt;gobierno&lt;/strong&gt; cambian la vida cada día.&lt;/p&gt;&#xA;&lt;p&gt;En &lt;strong&gt;comparación&lt;/strong&gt;, en pequeña ciudades de los Estados Unidos como Charlottesville, casi todas las personas tienen carro y viven en lugares menos &lt;strong&gt;densos&lt;/strong&gt;. En los Estados Unidos, la cultura de carros es muy fuerte. Por eso, la idea de cerrar calles grandes no trabaja igual en todas las ciudades. Sin embargo, espero que hay más espacios públicos en los Estados Unidos.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Conclusión</title>
+				<link>https://jjcoop77.github.io/BasicSite.github.io/conclusion/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://jjcoop77.github.io/BasicSite.github.io/conclusion/</guid>
+				<description>&lt;p&gt;En conclusión, la Ciclovía es un buen ejemplo de la buena vida. &lt;u&gt;Se crea&lt;/u&gt; un espacio abierto para todos los miembros de la comunidad. Es importante que la ciudad &lt;u&gt;apoye&lt;/u&gt; el bienestar y el ocio. Recomiendo que los estudiantes visitan este proyecto o &lt;strong&gt;&lt;u&gt;investiguen&lt;/u&gt;&lt;/strong&gt; más sobre él. Es bueno visitar las calles abiertas y disfruta el aire libre.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Fuentes y Vocabulario</title>
+				<link>https://jjcoop77.github.io/BasicSite.github.io/fuentes-y-vocabulario/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://jjcoop77.github.io/BasicSite.github.io/fuentes-y-vocabulario/</guid>
+				<description>&lt;h2 id=&#34;vocab-i-looked-up&#34;&gt;Vocab I looked up&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Tramo&lt;/strong&gt; = Section&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gratis&lt;/strong&gt; = Free&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Comparación&lt;/strong&gt; = Comparison&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Densos&lt;/strong&gt; = Dense&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Densidad&lt;/strong&gt; = Density&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Gobierno&lt;/strong&gt; = Government&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Investiguen&lt;/strong&gt; = Research&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;works-cited&#34;&gt;Works Cited&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Alcaldía de Bogotá. &amp;ldquo;Ciclovía de Bogotá sigue creciendo: alcanzó 141,46 kilómetros por nuevo tramo en la localidad de Suba.&amp;rdquo; &lt;em&gt;Alcaldía de Bogotá&lt;/em&gt;, 14 Apr. 2026, bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/ciclovia-de-bogota-alcanzo-141-kilometros-nuevo-tramo-localidad-suba.&lt;/li&gt;&#xA;&lt;li&gt;Alcaldía de Bogotá. &amp;ldquo;Trivia: ¿Qué tanto sabes de la historia de la ciclovía de Bogotá?&amp;rdquo; &lt;em&gt;Alcaldía de Bogotá&lt;/em&gt;, 20 Dec. 2019, bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/historia-de-la-ciclovia-de-bogota-trivia.&lt;/li&gt;&#xA;&lt;li&gt;Data USA. &amp;ldquo;Charlottesville, VA.&amp;rdquo; &lt;em&gt;Data USA&lt;/em&gt;, 2024, datausa.io/profile/geo/charlottesville-va.&lt;/li&gt;&#xA;&lt;li&gt;IDRD. &amp;ldquo;La Ciclovía dominical se amplía 5,5 kilómetros.&amp;rdquo; &lt;em&gt;Instituto Distrital de Recreación y Deporte&lt;/em&gt;, 5 Mar. 2019, &lt;a href=&#34;https://www.idrd.gov.co/noticias/la-ciclovia-dominical-se-amplia-55-kilometros&#34;&gt;www.idrd.gov.co/noticias/la-ciclovia-dominical-se-amplia-55-kilometros&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;Foro Económico Mundial. &amp;ldquo;Ciclovía cumple 50 años: qué podemos aprender de Bogotá.&amp;rdquo; &lt;em&gt;Foro Económico Mundial&lt;/em&gt;, 21 Nov. 2024, es.weforum.org/stories/built-environment-and-infrastructure/50-years-ciclovia-open-streets-cycling-cars.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;media-attributions&#34;&gt;Media Attributions:&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Front Page Image: [https://100libroslibres.com/ciclovias-bogota-para-el-ciudadano-contenido]&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 	</channel>
 </rss>
