@@ -5,3 +5,6 @@
 .nested-copy-line-height p, .nested-copy-line-height li {
   font-size: 1.7rem !important;
 }
+@media (max-width: 900px) {
+  article img { float: none !important; margin: 15px 0 !important; width: 100% !important; }
+}
